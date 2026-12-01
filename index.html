@@ -1,424 +1,415 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>2026 엎드림 전도축제 Love Letter</title>
-<meta name="description" content="2026년 11월 15일(일) 오후 1시 50분, 광음교회 엎드림 청년부 전도축제에 여러분을 초대합니다!">
-<meta name="theme-color" content="#7e1e00">
-<meta name="color-scheme" content="light">
-
-<!-- 카카오톡·인스타 등 링크 공유 미리보기 -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://updreamyouth.github.io/loveletter/">
-<meta property="og:title" content="2026 엎드림 전도축제 Love Letter">
-<meta property="og:description" content="11월 15일(일) 오후 1:50 · 광음교회 지하1층 본당 · 20세 이상 누구나">
-<meta property="og:image" content="https://updreamyouth.github.io/loveletter/images/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-
+<title>12월의 은혜 · 2026 연말 회고 질문 31</title>
+<!-- 홈 화면 아이콘 -->
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="12월의 은혜">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#10211C">
 <style>
-  /* 레코체 (아임웹 템플릿의 제목 글꼴) */
-  @font-face {
-    font-family: "Reko";
-    src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/Recipekorea.woff") format("woff");
-    font-weight: normal;
-    font-display: swap;
-  }
+/* 온글잎 류류체 (눈누 웹폰트) */
+@font-face{
+  font-family:"OngleipRyuryu";
+  src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/2405-2@1.0/Ownglyph_ryurue-Rg.woff2") format("woff2");
+  font-weight:normal; font-display:swap;
+}
+:root{
+  --night:#10211C; --paper:#F4F0E8; --paper-2:#E9E1D3; --line:#DDD3C3;
+  --ink:#2B2220; --soft:#7E726B; --ribbon:#8E2A2E; --gold:#C9A55C; --on-night:#F4EDE3;
+  --hand:"OngleipRyuryu","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+body,button,input,textarea{font-synthesis:none}
+body{
+  margin:0; min-height:100vh; color:var(--ink); font-family:var(--hand); font-size:19px; line-height:1.55;
+  background:var(--night);
+  background-image:radial-gradient(rgba(255,230,170,.18) 1px,transparent 1.6px),radial-gradient(rgba(140,210,190,.12) 1px,transparent 1.5px);
+  background-size:34px 30px,22px 26px; background-position:0 0,11px 13px;
+}
+button,input,textarea{font:inherit; color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold); outline-offset:2px}
 
-  :root {
-    --brand: #7e1e00;
-    --cream: #fff8e7;
-    --yellow: #ffdf74;
-    --yellow-dark: #f5c95c;
-    --title: "Montserrat", "Reko", "Pretendard", sans-serif;
-    --reko: "Reko", "Pretendard", sans-serif;
-    --body: "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  }
+.wrap{max-width:560px; margin:0 auto; padding:26px 14px 40px}
+.head{color:var(--on-night); text-align:center; margin-bottom:18px}
+.head h1{font-size:38px; line-height:1.2; margin:0; font-weight:400}
+.head p{margin:6px 0 0; opacity:.85; word-break:keep-all}
+.card{background:var(--paper); border-radius:6px; box-shadow:0 14px 34px rgba(0,0,0,.3); padding:16px 14px 18px; text-align:center}
+.me{display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; margin:0 0 10px; font-size:18px}
+.me input{width:9em; border:0; border-bottom:1px solid var(--line); background:transparent; padding:2px 4px; text-align:center; font-size:19px}
+.me button{border:1px solid var(--ribbon); background:transparent; color:var(--ribbon); border-radius:999px; padding:1px 12px; font-size:16px}
+.me .hint{width:100%; color:var(--soft); font-size:15px; margin:0; word-break:keep-all}
+.me b{font-weight:400; color:var(--ribbon); font-size:22px}
+.count{font-size:21px; margin:0 0 4px}
+.count b{color:var(--ribbon); font-size:28px; font-weight:400}
+.bar{height:8px; border-radius:999px; background:var(--paper-2); overflow:hidden; margin:0 auto 10px; max-width:280px}
+.bar i{display:block; height:100%; width:0; background:linear-gradient(90deg,#E8B84A,#C9A55C); border-radius:inherit; transition:width .6s ease}
+.tree{position:relative; width:min(100%,440px); margin:0 auto; container-type:inline-size}
+.tree img{display:block; width:100%; mix-blend-mode:multiply}
+.note{color:var(--soft); font-size:16px; margin:12px 0 0; word-break:keep-all}
+.status{margin:12px 0 0; padding:10px 12px; border-radius:6px; background:#FFF1D6; color:#6A4300; font-size:16px}
+.status[hidden]{display:none}
+.status button{background:none; border:0; text-decoration:underline; color:inherit; padding:0 0 0 6px}
+footer{color:var(--on-night); opacity:.6; text-align:center; font-size:15px; margin-top:22px}
 
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--cream);
-    color: var(--brand);
-    font-family: var(--body);
-    font-size: 16px;
-    line-height: 1.8;
-    word-break: keep-all;
-  }
-  img { max-width: 100%; height: auto; display: block; }
-  a { color: inherit; }
-  a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
-  p { margin: 0; }
+/* 크레파스 오너먼트 */
+.orn{
+  position:absolute; width:8.4cqw; aspect-ratio:100/110; border:0; padding:0; background:none;
+  transform:translate(-50%,-56%); color:#FFF4EA;
+}
+.orn svg{position:absolute; inset:0; width:100%; height:100%; overflow:visible}
+.orn span{
+  position:absolute; left:0; right:0; top:56%; transform:translateY(-50%);
+  text-align:center; font-size:3.8cqw; line-height:1; text-shadow:0 0 .3cqw rgba(0,0,0,.75),0 0 .9cqw rgba(0,0,0,.45);
+}
+.orn.lit{color:#6A4206; filter:drop-shadow(0 0 1.6cqw rgba(255,196,80,.85))}
+.orn.lit span{text-shadow:none}
+.orn.locked{color:#8A7D72; cursor:default}
+.orn.locked span{text-shadow:none}
+.orn.today{animation:sway 2.6s ease-in-out infinite; transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:translate(-50%,-56%) rotate(-5deg)}50%{transform:translate(-50%,-56%) rotate(5deg)}}
 
-  .yellow { background: var(--yellow) url("images/bg-yellow.jpg") center top / 600px auto repeat; }
-  .inner { width: min(100% - 40px, 680px); margin-inline: auto; }
-
-  /* ---------- 헤더 ---------- */
-  .site-header {
-    padding-top: env(safe-area-inset-top, 0px);
-    border-bottom: 1px solid var(--brand);
-  }
-  .site-header .logo { width: 280px; margin: 12px auto; }
-
-  /* ---------- 메인 비주얼 ---------- */
-  .hero { text-align: center; padding: 60px 0 70px; }
-  .hero h1 { margin: 0; font-weight: normal; line-height: 1.05; }
-  .hero .en {
-    display: block;
-    font-family: "Montserrat", sans-serif; font-weight: 800;
-    font-size: clamp(34px, 9vw, 56px); letter-spacing: -0.01em;
-  }
-  .hero .ko {
-    display: block; margin-top: 10px;
-    font-family: var(--reko);
-    font-size: clamp(40px, 11vw, 66px);
-  }
-  .hero .date {
-    margin-top: 40px;
-    font-family: "Montserrat", sans-serif; font-weight: 700;
-    font-size: clamp(16px, 3.6vw, 20px);
-  }
-  .hero .invite { margin-top: 18px; font-weight: 700; font-size: clamp(14px, 3.8vw, 18px); line-height: 1.9; }
-  .hero .invite strong { font-weight: 900; }
-  .hero .poster {
-    width: min(100%, 420px); margin: 46px auto 0;
-    border-radius: 28px; overflow: hidden;
-  }
-
-  /* ---------- 프로그램 ---------- */
-  .program { padding: 70px 0 30px; }
-  .item { margin-bottom: 90px; }
-  .item .num { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 22px; line-height: 1; }
-  .item h2 {
-    margin: 12px 0 14px;
-    font-family: var(--reko); font-weight: normal;
-    font-size: clamp(26px, 7vw, 36px); line-height: 1.35;
-  }
-  .item .sub { font-weight: 700; font-size: 15px; line-height: 1.75; margin-bottom: 28px; }
-  .item .photo { border-radius: 16px; overflow: hidden; margin-bottom: 28px; }
-  .item .photo.plain { border-radius: 0; }
-  .item .desc { font-size: 15.5px; line-height: 1.95; }
-
-  .overlay { position: relative; }
-  .overlay::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.35); }
-  .overlay span {
-    position: absolute; inset: 0; z-index: 1;
-    display: grid; place-items: center; text-align: center; padding: 0 16px;
-    color: #fff; font-size: clamp(15px, 4vw, 19px); font-weight: 500;
-  }
-  .gift { width: 72%; margin: 0 auto 10px; }
-
-  /* ---------- 일정 ---------- */
-  .schedule { padding: 80px 0 60px; text-align: center; }
-  .schedule h2 { margin: 0 0 22px; font-family: var(--reko); font-weight: normal; font-size: clamp(30px, 8vw, 40px); }
-  .schedule .lead { font-size: 14.5px; line-height: 2.05; margin-bottom: 36px; }
-  .timetable { width: 100%; border-collapse: collapse; text-align: left; font-size: 15px; }
-  .timetable caption {
-    caption-side: top; padding: 12px; font-weight: 700; text-align: center;
-    background: var(--yellow-dark); border-top: 1px solid rgba(126,30,0,.3); border-bottom: 1px solid rgba(126,30,0,.3);
-  }
-  .timetable th, .timetable td { padding: 14px 10px; border-bottom: 1px solid rgba(126,30,0,.3); vertical-align: middle; }
-  .timetable th { width: 34%; font-weight: 700; white-space: nowrap; }
-  .timetable tr:last-child th, .timetable tr:last-child td { border-bottom: 2px solid var(--brand); }
-
-  /* ---------- 러브레터 ---------- */
-  .letter-img { width: 100%; }
-  .letter-text { padding: 46px 0 70px; font-weight: 700; font-size: 15px; line-height: 2.05; }
-  .letter-text p + p { margin-top: 2.05em; }
-
-  /* ---------- 교회 사진 ---------- */
-  .church { position: relative; }
-  .church img { width: 100%; max-height: 900px; object-fit: cover; }
-  .church p {
-    position: absolute; left: 0; right: 0; bottom: 18%;
-    width: min(100% - 40px, 680px); margin-inline: auto;
-    color: #fff; font-family: var(--reko); font-size: clamp(19px, 5vw, 30px); line-height: 1.45;
-    text-shadow: 0 2px 10px rgba(0,0,0,.45);
-  }
-
-  /* ---------- 푸터 ---------- */
-  footer { padding: 30px 0 calc(40px + env(safe-area-inset-bottom, 0px)); text-align: center; }
-  footer hr { border: 0; border-top: 1px solid var(--brand); margin: 0 0 40px; }
-  .footer-logo { width: 150px; margin: 0 auto 30px; }
-  .links { display: grid; justify-items: center; gap: 12px; margin-bottom: 50px; }
-  .pill {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 9px 30px; border-radius: 999px;
-    background: var(--brand); color: #fff; text-decoration: none; font-size: 14px;
-  }
-  .pill svg { width: 15px; height: 15px; fill: currentColor; }
-  .routes-title { font-size: 15px; margin-bottom: 18px; }
-  .routes { text-align: left; font-size: 13.5px; line-height: 2.2; display: inline-block; }
-  .routes b { font-weight: 700; }
-  .addr { margin-top: 30px; font-size: 14px; }
-  .map-links { margin-top: 10px; font-size: 13.5px; }
-  .map-links a { text-underline-offset: 3px; margin: 0 6px; }
-
-  /* ---------- 스크롤 등장 효과 (아임웹 fadeInUp 재현) ---------- */
-  .js .reveal { opacity: 0; transform: translate3d(0, 40px, 0); }
-  .js .reveal.is-in { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s ease; }
-  /* 사진 일부는 위로 움직이지 않고 서서히 나타나기만 (원본 fadeIn) */
-  .js .reveal.fade { transform: none; }
-  /* Love Letter 이미지: 원본 jackInTheBox 효과 */
-  .js .reveal.jack { transform: none; }
-  .js .reveal.jack.is-in { transition: none; animation: jackInTheBox .9s ease both; }
-  @keyframes jackInTheBox {
-    from { opacity: 0; transform: scale(.1) rotate(30deg); transform-origin: center bottom; }
-    50%  { transform: rotate(-10deg); }
-    70%  { transform: rotate(3deg); }
-    to   { opacity: 1; transform: scale(1); }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .js .reveal, .js .reveal.jack.is-in { opacity: 1; transform: none; animation: none; }
-  }
-
-  /* ---------- 슬라이드 배너 ---------- */
-  .slider { position: relative; border-radius: 16px; overflow: hidden; margin-bottom: 28px; touch-action: pan-y; }
-  .slider-track { display: flex; transition: transform .5s ease; }
-  .slider-track img { flex: 0 0 100%; width: 100%; aspect-ratio: 1023 / 620; object-fit: cover; }
-  .slider-btn {
-    position: absolute; top: 50%; transform: translateY(-50%);
-    width: 36px; height: 36px; border-radius: 50%;
-    border: 1.5px solid rgba(255,255,255,.85); background: rgba(0,0,0,.15);
-    color: #fff; font-size: 18px; line-height: 1; cursor: pointer;
-    display: grid; place-items: center;
-  }
-  .slider-btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
-  .slider-btn.prev { left: 10px; }
-  .slider-btn.next { right: 10px; }
-  .slider-dots { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 8px; }
-  .slider-dots button {
-    width: 8px; height: 8px; padding: 0; border-radius: 50%; border: 0; cursor: pointer;
-    background: rgba(255,255,255,.5);
-  }
-  .slider-dots button[aria-current="true"] { background: #fff; }
-  @media (prefers-reduced-motion: reduce) { .slider-track { transition: none; } }
-
-  /* PC: 프로그램 항목을 사진/글 2단으로 */
-  @media (min-width: 900px) {
-    .program .inner { width: min(100% - 80px, 1040px); }
-    .item { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; column-gap: 60px; align-items: start; }
-    .letter-img { max-width: 680px; margin-inline: auto; }
-    .church img { max-height: 640px; }
-    .item .text-col { grid-column: 1; }
-    .item .media-col { grid-column: 2; grid-row: 1 / span 2; }
-    .item:nth-child(even) .text-col { grid-column: 2; }
-    .item:nth-child(even) .media-col { grid-column: 1; }
-    .item .desc { grid-column: inherit; }
-  }
+/* 답 쓰기 시트 */
+.backdrop{position:fixed; inset:0; z-index:30; background:rgba(10,8,8,.55); display:none; align-items:flex-end; justify-content:center}
+.backdrop.on{display:flex}
+.sheet{
+  width:min(100%,560px); max-height:88vh; overflow-y:auto; overscroll-behavior:contain;
+  background:var(--paper); border-radius:18px 18px 0 0; padding:18px 20px calc(24px + env(safe-area-inset-bottom,0px));
+  box-shadow:0 -10px 30px rgba(0,0,0,.25);
+}
+@media (prefers-reduced-motion:no-preference){ .backdrop.on .sheet{animation:up .28s ease-out} @keyframes up{from{transform:translateY(30px);opacity:.5}} }
+.sheet-top{display:flex; justify-content:space-between; align-items:center}
+.sheet-top .dt{color:var(--ribbon); font-size:21px}
+.close{background:none; border:0; color:var(--soft); font-size:18px; padding:4px}
+.qq{font-size:27px; line-height:1.4; margin:4px 0 14px; word-break:keep-all; font-weight:400}
+.form textarea{width:100%; min-height:110px; resize:vertical; border:1px solid var(--line); background:#FFFDF8; border-radius:6px; padding:10px 12px; font-size:19px; line-height:1.6}
+.opts{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:8px}
+.opts input[type=text]{flex:1 1 130px; min-width:0; border:0; border-bottom:1px solid var(--line); background:transparent; padding:4px 0; font-size:19px}
+.opts label{display:flex; gap:5px; align-items:center; color:var(--soft); font-size:17px}
+.send{margin-left:auto; border:0; background:var(--ribbon); color:#FFF6F0; padding:7px 18px; border-radius:6px; font-size:19px}
+.send:disabled{opacity:.5}
+.locked-note{color:var(--soft); background:var(--paper-2); border-radius:6px; padding:12px 14px; margin:0}
+.s-status{color:#8E2A2E; font-size:16px; margin:8px 0 0}
+.s-status[hidden]{display:none}
+.ans-h{color:var(--soft); font-size:17px; font-weight:400; margin:20px 0 6px}
+.answers{list-style:none; margin:0; padding:0}
+.answers li{border-top:1px solid var(--line); padding:10px 0}
+.answers p{margin:0; white-space:pre-wrap; overflow-wrap:anywhere}
+.answers .who{color:var(--soft); font-size:15px}
+.empty{text-align:center; color:var(--soft); font-size:17px; padding:6px 0; border:0 !important}
+.empty img{display:block; width:120px; margin:0 auto 4px; mix-blend-mode:multiply}
+.new{animation:flash 1.4s ease-out}
+@keyframes flash{from{background:rgba(201,165,92,.3)}to{background:transparent}}
+.toast{position:fixed; left:50%; bottom:calc(24px + env(safe-area-inset-bottom,0px)); z-index:40; transform:translateX(-50%); background:#2B2220; color:#F4EDE3; padding:8px 16px; border-radius:999px; font-size:17px; opacity:0; transition:opacity .25s; pointer-events:none}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){ .orn.today,.new,.backdrop.on .sheet{animation:none} .bar i{transition:none} }
 </style>
 </head>
 <body>
+<main class="wrap">
+  <header class="head">
+    <h1>12월의 은혜</h1>
+    <p>하루에 하나씩 질문에 답할 때마다<br>트리 장식에 불이 켜져요</p>
+  </header>
+  <section class="card">
+    <div class="me" id="me"></div>
+    <p class="count">내가 밝힌 장식 <b id="litN">0</b> / 31</p>
+    <div class="bar"><i id="litBar"></i></div>
+    <div class="tree" id="tree"><img src="images/tree.webp" alt="십자가가 달린 크리스마스트리 그림"></div>
+    <p class="note">장식을 누르면 질문이 열려요</p>
+    <div class="status" id="status" role="status" hidden></div>
+  </section>
+  <footer>질문 출처: lovegrowletter 크리스천 연말 회고 질문 31가지</footer>
+</main>
 
-<header class="site-header yellow">
-  <img class="logo reveal" src="images/logo.png" alt="2026 엎드림 전도축제 Love Letter" width="579" height="303">
-</header>
-
-<section class="hero yellow">
-  <div class="inner">
-    <h1 class="reveal"><span class="en">UPDREAM<br>YOUTH</span><span class="ko">엎드림 청년부</span></h1>
-    <p class="date reveal">2026.11.15 (SUN) 1:50 PM</p>
-    <p class="invite reveal">2026년 11월 15일에 열릴<br>광음교회 엎드림 청년부 전도축제에 여러분을 초대합니다!</p>
-    <img class="poster reveal" src="images/post.png" alt="전도 축제 초대장. 날짜 2026년 11월 15일, 장소 광음교회 지하1층 본당, 대상 20세 이상 누구나" width="700" height="1244">
+<div class="backdrop" id="backdrop">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sQ">
+    <div class="sheet-top"><span class="dt" id="sDate"></span><button class="close" id="close" type="button">닫기</button></div>
+    <h2 class="qq" id="sQ"></h2>
+    <div id="sForm"></div>
+    <p class="s-status" id="sStatus" role="status" hidden></p>
+    <h3 class="ans-h" id="sAnsH"></h3>
+    <ul class="answers" id="sAns"></ul>
   </div>
-</section>
-
-<section class="program">
-  <div class="inner">
-
-    <article class="item">
-      <div class="text-col">
-        <p class="num reveal">01</p>
-        <h2 class="reveal">함께 찬양해요!</h2>
-        <p class="sub reveal">UYC와 위아워십이 함께해요!</p>
-      </div>
-      <div class="media-col reveal">
-        <img class="photo plain" src="images/worship.png" alt="청년부 찬양팀과 워십팀의 찬양 모습" width="699" height="488" loading="lazy">
-      </div>
-      <p class="desc text-col reveal">청년부 찬양팀, 워십팀과 함께하는 즐거운 찬양 시간!<br>다 함께 찬양하며 예배의 기쁨을 누리고,<br>우리의 마음을 모아 찬양🎵 과 춤💃으로 하나님께<br>사랑과 감사를 올려드리는 시간입니다.<br>찬양 가운데 임하시는 하나님의 은혜를 경험해 보세요!</p>
-    </article>
-
-    <article class="item">
-      <div class="text-col">
-        <p class="num reveal">02</p>
-        <h2 class="reveal">은혜로운 말씀</h2>
-        <p class="sub reveal">이기찬 목사님의 설교</p>
-      </div>
-      <div class="media-col">
-        <div class="slider" aria-roledescription="carousel" aria-label="설교 사진">
-          <div class="slider-track">
-            <img src="images/sermon1.jpeg" alt="설교하시는 이기찬 목사님, 자막: 두려워하지 말고 믿기만 하라" width="1023" height="620" loading="lazy">
-            <img src="images/sermon2.jpeg" alt="강단에서 설교하시는 이기찬 목사님" width="1024" height="610">
-          </div>
-          <button class="slider-btn prev" type="button" aria-label="이전 사진">&#8249;</button>
-          <button class="slider-btn next" type="button" aria-label="다음 사진">&#8250;</button>
-          <div class="slider-dots"></div>
-        </div>
-      </div>
-      <p class="desc text-col reveal">누군가의 말 한마디가 간절해지는 날,<br>따뜻한 위로가 필요한 순간,<br>하나님께서 당신에게 전하고 싶은 이야기가 있습니다.<br><br>말씀을 통해 전해지는 하나님의 사랑❤<br>하나님께서 우리에게 전하고 싶은 이야기는 무엇일까요?</p>
-    </article>
-
-    <article class="item">
-      <div class="text-col">
-        <p class="num reveal">03</p>
-        <h2 class="reveal">성가대팀의 특별 공연</h2>
-        <p class="sub reveal">엎드림 청년부에서만 볼 수 있는 특별한 공연!</p>
-      </div>
-      <div class="media-col reveal fade">
-        <div class="photo overlay">
-          <img src="images/choir.jpg" alt="뚜카펠라 팀의 공연 모습" width="700" height="342" loading="lazy">
-          <span>뚜카펠라의 공연을 기대해 주세요 !</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="item">
-      <div class="text-col">
-        <p class="num reveal">04</p>
-        <h2 class="reveal">처음 오신다고요?<br>웰컴키트 받아가세요!</h2>
-        <p class="sub reveal">환영의 의미로 준비한 웰컴키트!<br>무엇인지 궁금하다면 방문 후 확인해보기!</p>
-      </div>
-      <div class="media-col reveal fade">
-        <img class="gift" src="images/gift.png" alt="빨간 리본이 묶인 선물 상자" width="640" height="640" loading="lazy">
-      </div>
-    </article>
-
-    <article class="item">
-      <div class="text-col">
-        <p class="num reveal">05</p>
-        <h2 class="reveal">배부른 게 최고야!</h2>
-        <p class="sub reveal">예배로 마음을 채웠다면, 이제는 배를 채울 시간 🍚</p>
-      </div>
-      <div class="media-col reveal fade">
-        <img class="photo" src="images/meal.jpg" alt="청년들이 함께 식사하며 웃는 사진들" width="700" height="1244" loading="lazy">
-      </div>
-      <p class="desc text-col reveal">맛있는 음식과 즐거운 대화가 기다리는 식탁 교제!<br>이야기를 듣고 나누며 웃고 떠들다 보면<br>어느새 한 걸음 더 가까워져 있는 우리<br>배도 마음도 든든하게 채워 가요 :)</p>
-    </article>
-
-  </div>
-</section>
-
-<section class="schedule yellow">
-  <div class="inner">
-    <h2 class="reveal">일정</h2>
-    <p class="lead reveal">이 공동체가 하나 되어 기쁨으로 예배하고 하나님의 복음을<br>전하기 위해 축제의 장을 마련합니다.<br>몸과 마음이 지친 청년들, 위로가 필요한 청년들,<br>더욱더 하나님과 가까워져 가길 원하는 청년들까지<br>모두 함께 이 순간을 즐겨보세요.</p>
-    <table class="timetable reveal">
-      <caption>11월 15일 (일)</caption>
-      <tr><th scope="row">13시 50분</th><td>본당으로 모여 찬양으로 예배 열기</td></tr>
-      <tr><th scope="row">14시-15시</th><td>찬양, 말씀, 기도, 특별 공연</td></tr>
-      <tr><th scope="row">15시-15시 30분</th><td>광고 및 환영회</td></tr>
-      <tr><th scope="row">15시 30~</th><td>맛있는 음식 먹으며 이야기 나눠요!</td></tr>
-    </table>
-  </div>
-</section>
-
-<section>
-  <img class="letter-img reveal jack" src="images/loveletter.jpg" alt="하트 위에 Love Letter라고 쓰인 로고" width="700" height="450" loading="lazy">
-  <div class="inner letter-text reveal">
-    <p>누군가에게 편지를 받는다는 건 참 설레는 일이죠</p>
-    <p>어느 날, 나를 향한 편지 한 통이 도착한다면 어떨까요?</p>
-    <p>그 편지에 담긴 이야기가 궁금하지 않으신가요?<br>어쩌면 오래 기다려 온 이야기가 이 안에 담겨 있을지도 몰라요.</p>
-    <p>이번 LOVE LETTER에서<br>말씀과 찬양, 교제를 통해 하나님을 만나고,<br>우리를 향한 그분의 마음에 귀 기울여 보세요 ❤</p>
-  </div>
-</section>
-
-<section class="church">
-  <img src="images/church.jpg" alt="광음교회 건물 전경" width="900" height="1200" loading="lazy">
-  <p class="reveal">혼자 짊어지기 무거웠던 마음들,<br>함께 나누며 따뜻한 위로를 얻는 곳,<br>엎드림 청년부에 당신을 초대합니다</p>
-</section>
-
-<footer>
-  <div class="inner">
-    <hr>
-    <img class="footer-logo reveal" src="images/footer-logo.png" alt="2026 엎드림 전도축제" width="700" height="394" loading="lazy">
-    <div class="links reveal">
-      <a class="pill" href="https://www.instagram.com/updream_youth" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.7.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.3 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.3-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg>
-        Instagram
-      </a>
-      <a class="pill" href="https://www.youtube.com/@updream_youth" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
-        Youtube
-      </a>
-      <a class="pill" href="https://kwangeum.org" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l-1 3H9v2h2v2l-7 4v2h2v7h5v-5h2v5h5v-7h2v-2l-7-4V7h2V5h-2l-1-3z"/></svg>
-        광음교회 홈페이지
-      </a>
-    </div>
-
-    <p class="routes-title">교통 안내 및 상세주소</p>
-    <div class="routes reveal">
-      <b>송내역</b>: 송내역 B 정류장 --&gt; 33, 66번 버스 탑승 --&gt; [상동중학교]<br>
-      <b>상동역</b>: 3번 출구 앞 정류장 --&gt; 33, 66번 버스 탑승 --&gt; [상미초등학교]<br>
-      <b>부천시청역</b>: 경기예고 앞 정류장 --&gt; 66번 버스 탑승 --&gt; [상동중학교]<br>
-      <b>부평역</b>: 테마의 거리 앞 정류장 --&gt; 579번 버스 탑승 --&gt; [부평동중]
-    </div>
-    <p class="addr">경기 부천시 원미구 상이로 92 광음교회 / (032)320-0690,0691</p>
-    <p class="map-links">
-      <a href="https://map.naver.com/p/search/%EA%B4%91%EC%9D%8C%EA%B5%90%ED%9A%8C" target="_blank" rel="noopener">네이버 지도</a>
-      <a href="https://map.kakao.com/?q=%EA%B4%91%EC%9D%8C%EA%B5%90%ED%9A%8C" target="_blank" rel="noopener">카카오맵</a>
-    </p>
-  </div>
-</footer>
-
+</div>
+<div class="toast" id="toast" role="status"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- 크레파스 느낌: 가장자리를 울퉁불퉁하게 + 종이 결이 비치도록 군데군데 비우기 -->
+    <filter id="crayon0" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="2" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="8" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.22" result="holes"/>
+      <feComposite in="rough" in2="holes" operator="in"/>
+    </filter>
+    <filter id="crayon1" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="11" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="9" xChannelSelector="G" yChannelSelector="R" result="rough"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="19" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.22" result="holes"/>
+      <feComposite in="rough" in2="holes" operator="in"/>
+    </filter>
+    <filter id="crayon2" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="23" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="7" xChannelSelector="R" yChannelSelector="B" result="rough"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="31" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.22" result="holes"/>
+      <feComposite in="rough" in2="holes" operator="in"/>
+    </filter>
+    <clipPath id="ball"><circle cx="50" cy="62" r="40"/></clipPath>
+  </defs>
+</svg>
 
 <script>
-/* 스크롤 등장 효과 */
-(function () {
-  var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-in'); }); return; }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
+/* ================= 설정 ================= */
+const API_URL = "https://script.google.com/macros/s/AKfycbxdZ8aYbJtDEWdnMnmgt8spB30y1WOgNSJho5dmK4lz3SqwmbKrwWUMXnY4JZsRKVbH/exec";
+const YEAR = 2026, MONTH = 12;
+const WREATH = "images/wreath.webp";
+
+const QUESTIONS = [
+  "올해 하나님께 가장 감사한 일은 무엇인가요?","올해 가장 행복했던 순간은 언제인가요?","올해 응답받은 기도 제목은 무엇인가요?",
+  "올해 내게 가장 큰 위로가 되었던 말씀은 무엇인가요?","올해 가장 많이 들었던 찬양은 무엇인가요?","올해 하나님께 가장 많이 드렸던 기도는 무엇인가요?",
+  "올해 하나님의 사랑을 깊이 느꼈던 순간은 언제인가요?","올해 당연하게 여겼지만 돌아보니 하나님의 은혜였던 것은 무엇인가요?","올해 하나님께서 만나게 해 주신 감사한 사람은 누구인가요?",
+  "올해 나의 신앙에 좋은 영향을 준 사람은 누구인가요?","지난해보다 신앙적으로 성장한 부분은 무엇인가요?","올해 믿음으로 도전했던 일은 무엇인가요?",
+  "올해 하나님께 순종하기 위해 내린 결정은 무엇인가요?","올해 가장 힘들었던 순간에 나를 붙들어 준 것은 무엇인가요?","아직 응답을 기다리고 있는 기도 제목은 무엇인가요?",
+  "처음에는 이해하기 어려웠지만 지금은 감사한 일이 있나요?","올해 하나님을 의지하며 극복한 어려움은 무엇인가요?","올해 교회에서 가장 기억에 남는 행사는 무엇인가요?",
+  "올해 신앙생활을 하며 가장 아쉬웠던 점은 무엇인가요?","올해 하나님 앞에서 회개하고 싶은 것은 무엇인가요?","아직 용서하지 못한 사람이 있나요?",
+  "올해 나는 누구에게 하나님의 사랑을 전했나요?","올해 신앙 공동체 안에서 가장 감사했던 순간은 언제인가요?","이번 성탄절에 하나님의 사랑을 전하고 싶은 사람은 누구인가요?",
+  "예수님이 이 땅에 오신 것은 내게 어떤 의미인가요?","하나님과 함께한 2026년을 한 단어로 표현한다면 무엇인가요?","올해 하나님에 대해 새롭게 깨달은 것은 무엇인가요?",
+  "한 해를 마무리하며 하나님 앞에 내려놓고 싶은 것은 무엇인가요?","새해에 실천하고 싶은 신앙 습관은 무엇인가요?","새해에는 하나님 앞에서 어떤 사람으로 살아가고 싶나요?",
+  "한 해 동안 함께하신 하나님께 어떤 고백을 드리고 싶나요?"
+];
+/* ======================================== */
+
+(() => {
+  const $ = id => document.getElementById(id);
+  const el = (t,c,x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const store = {
+    get(k){ try { return localStorage.getItem(k); } catch { return null; } },
+    set(k,v){ try { localStorage.setItem(k,v); } catch {} }
+  };
+  const reduced = () => matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+  function seoul(){
+    return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()).split("-").map(Number);
+  }
+  function localOpenDay(){ const p = seoul(), c = p[0]*12+p[1], t = YEAR*12+MONTH; return c < t ? 0 : c > t ? 31 : p[2]; }
+  function todayDay(){ const p = seoul(); return p[0] === YEAR && p[1] === MONTH ? p[2] : 0; }
+
+  let openDay = localOpenDay();
+  let answers = [], loaded = false, loadErr = null;
+  // 이 기기에서 답한 날 (이름 없이 남긴 답 포함)
+  const mine = new Set(JSON.parse(store.get("advent-mine") || "[]"));
+  // 내 이름: 적어 두면 어디서 열어도 그 이름으로 남긴 답의 장식에 불이 켜져요
+  let myName = store.get("advent-nick") || "";
+  const norm = v => String(v || "").replace(/\s+/g, "").toLowerCase();
+  function litDays(){
+    const set = new Set([...mine].filter(d => d >= 1 && d <= 31));
+    const me = norm(myName);
+    if (me) for (const a of answers) if (norm(a.author) === me) set.add(a.day);
+    return set;
+  }
+  function renderMe(editing){
+    const box = $("me"); box.replaceChildren();
+    if (myName && !editing) {
+      const n = el("span"); n.append(el("b",null,myName), document.createTextNode("님의 트리"));
+      const b = el("button",null,"이름 바꾸기"); b.type = "button"; b.onclick = () => renderMe(true);
+      box.append(n, b); return;
+    }
+    const f = el("form"); f.style.display = "contents";
+    const inp = el("input"); inp.type = "text"; inp.maxLength = 20; inp.placeholder = "내 이름"; inp.value = myName; inp.setAttribute("aria-label","내 이름");
+    const b = el("button",null,"저장"); b.type = "submit";
+    f.append(inp, b);
+    f.onsubmit = e => {
+      e.preventDefault();
+      myName = inp.value.trim().slice(0,20); store.set("advent-nick", myName);
+      renderMe(); renderTree();
+    };
+    box.append(f, el("p","hint","답할 때 쓰는 이름을 적어 두면, 어디서 열어도 내 장식에 불이 켜져요."));
+    if (editing) inp.focus();
+  }
+
+  function ago(ts){ const s=Math.max(0,(Date.now()-ts)/1000); if(s<60) return "방금"; if(s<3600) return Math.floor(s/60)+"분 전"; if(s<86400) return Math.floor(s/3600)+"시간 전"; return Math.floor(s/86400)+"일 전"; }
+  function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("on"); clearTimeout(toast.t); toast.t=setTimeout(()=>t.classList.remove("on"),1800); }
+  function lockedMsg(d){ return d === todayDay() + 1 ? "내일 열려요" : "12월 " + d + "일에 열려요"; }
+
+  /* ---------- 서버 ---------- */
+  async function api(method, body){
+    let res;
+    try {
+      res = method === "GET"
+        ? await fetch(API_URL + "?action=list", { cache: "no-store" })
+        : await fetch(API_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(body) });
+    } catch { throw { code: "network" }; }
+    let d; try { d = await res.json(); } catch { throw { code: "bad_response" }; }
+    if (!d.ok) throw { code: d.error || "server_error" };
+    return d;
+  }
+  function message(e, write){
+    return ({
+      network: write ? "연결이 끊겨 답이 저장됐는지 확실하지 않아요. 새로고침해서 확인한 뒤 없으면 다시 남겨 주세요."
+                     : "서버에 연결하지 못했어요. 인터넷 연결을 확인해 주세요.",
+      bad_response: "서버 응답을 읽지 못했어요. 잠시 뒤 다시 시도해 주세요.",
+      locked_day: "아직 열리지 않은 날이에요.",
+      empty_body: "답을 적어 주세요."
+    })[e.code] || "저장하지 못했어요. 잠시 뒤 다시 시도해 주세요.";
+  }
+  async function load(){
+    try {
+      const d = await api("GET");
+      if (Number.isInteger(d.openDay)) openDay = d.openDay;
+      answers = Array.isArray(d.answers) ? d.answers.filter(a => a && a.day >= 1 && a.day <= 31) : [];
+      loaded = true; loadErr = null; $("status").hidden = true;
+    } catch (e) {
+      loadErr = e;
+      const s = $("status"); s.replaceChildren(document.createTextNode(message(e,false)));
+      const b = el("button",null,"다시 시도"); b.type = "button"; b.onclick = load; s.append(b); s.hidden = false;
+    }
+    renderTree();
+    if (sheetDay) renderSheetAnswers();
+  }
+
+  /* ---------- 트리 ---------- */
+  // 그림 속 트리 몸통에 맞춘 자리: 아래 줄부터 1일
+  const TREE_POS = (() => {
+    const rows = [8,7,6,4,3,2,1], ys = [87,78,69,60,51,42,33], pos = [];
+    let seed = 3; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    rows.forEach((n,r) => {
+      const y = ys[r], cx = 52 + (y - 33) / 54 * 3, half = Math.max(0, 4 + (y - 30) / 57 * 29 - 2.5);
+      for (let i = 0; i < n; i++) {
+        const x = n === 1 ? cx : cx - half + (2 * half) * i / (n - 1);
+        pos.push([x + (rnd() - .5) * 2.4, y + (rnd() - .5) * 3]);
+      }
     });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-  els.forEach(function (e) { io.observe(e); });
+    return pos;
+  })();
+
+  const ORN_COLORS = {
+    lit:    { fill:"#F2B53A", hatch:"#FFE38F", edge:"#C98516", cap:"#B98A3A" },
+    avail:  [ { fill:"#B8302E", hatch:"#E8735F", edge:"#7E1C1E", cap:"#C9A55C" },
+              { fill:"#2E6B45", hatch:"#7DB77A", edge:"#1D4A2F", cap:"#C9A55C" },
+              { fill:"#2F5E8C", hatch:"#8FB6DB", edge:"#1F3F60", cap:"#C9A55C" } ],
+    locked: { fill:"#F3EDE3", hatch:"#DCD1C3", edge:"#A99D92", cap:"#BDB1A3" }
+  };
+  function ornamentSVG(state, d){
+    const c = state === "avail" ? ORN_COLORS.avail[d % 3] : ORN_COLORS[state];
+    const f = "url(#crayon" + (d % 3) + ")";
+    const hatch = [-30,-14,2,18,34].map((o,i) =>
+      `<path d="M${10+o} ${100-i%2*4} L${70+o} ${28+i%2*3}" stroke="${c.hatch}" stroke-width="${i%2?5:7}" stroke-linecap="round" opacity="${state==="avail"?.38:.55}"/>`).join("");
+    const body = state === "locked"
+      ? `<circle cx="50" cy="62" r="38" fill="${c.fill}"/><g clip-path="url(#ball)">${hatch}</g>
+         <circle cx="50" cy="62" r="39" fill="none" stroke="${c.edge}" stroke-width="4"/>`
+      : `<circle cx="50" cy="62" r="40" fill="${c.fill}"/><g clip-path="url(#ball)">${hatch}</g>
+         <path d="M24 50 Q30 32 46 27" fill="none" stroke="#FFF6E6" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+         <circle cx="50" cy="62" r="40" fill="none" stroke="${c.edge}" stroke-width="3" opacity=".6"/>`;
+    return `<svg viewBox="0 0 100 110" aria-hidden="true" focusable="false">
+      <circle cx="50" cy="62" r="36" fill="#F7F1E6"/><rect x="41" y="11" width="18" height="9" rx="2" fill="#F7F1E6"/>
+      <g filter="${f}">
+        <path d="M42 8 Q50 -2 58 8" fill="none" stroke="${c.cap}" stroke-width="3.5" stroke-linecap="round"/>
+        <rect x="39" y="9" width="22" height="13" rx="3" fill="${c.cap}"/>
+        ${body}</g></svg>`;
+  }
+  function renderTree(){
+    const t = $("tree"); t.querySelectorAll(".orn").forEach(o => o.remove());
+    const today = todayDay(), lit = litDays();
+    TREE_POS.forEach(([x,y], i) => {
+      const d = i + 1, avail = d <= openDay, state = !avail ? "locked" : lit.has(d) ? "lit" : "avail";
+      const b = el("button","orn " + state + (d === today ? " today" : ""));
+      b.type = "button"; b.style.left = x + "%"; b.style.top = y + "%";
+      b.innerHTML = ornamentSVG(state, d);
+      b.append(el("span",null,String(d)));
+      const n = loaded && avail ? answers.filter(a => a.day === d).length : 0;
+      b.setAttribute("aria-label","12월 " + d + "일" + (!avail ? ", " + lockedMsg(d) : (lit.has(d) ? ", 내가 답함" : "") + (n ? ", 답 " + n + "개" : "")));
+      b.onclick = () => avail ? openSheet(d) : toast(lockedMsg(d));
+      t.append(b);
+    });
+    $("litN").textContent = lit.size;
+    $("litBar").style.width = (lit.size / 31 * 100) + "%";
+  }
+
+  /* ---------- 답 쓰기 시트 ---------- */
+  let sheetDay = 0, lastFocus = null;
+  function openSheet(d){
+    sheetDay = d; lastFocus = document.activeElement;
+    $("sDate").textContent = "12월 " + d + "일"; $("sQ").textContent = QUESTIONS[d-1];
+    $("sStatus").hidden = true;
+    renderForm(); renderSheetAnswers();
+    $("backdrop").classList.add("on"); $("close").focus();
+    history.replaceState(null, "", "#d" + d);
+  }
+  function closeSheet(){
+    $("backdrop").classList.remove("on"); sheetDay = 0;
+    history.replaceState(null, "", location.pathname + location.search);
+    if (lastFocus) lastFocus.focus();
+  }
+  $("close").onclick = closeSheet;
+  $("backdrop").addEventListener("click", e => { if (e.target === $("backdrop")) closeSheet(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && sheetDay) closeSheet(); });
+
+  function renderForm(){
+    const wrap = $("sForm"); wrap.replaceChildren();
+    const d = sheetDay;
+    if (d > openDay) { wrap.append(el("p","locked-note","이 질문은 " + lockedMsg(d) + ".")); return; }
+    const f = el("form","form");
+    const ta = el("textarea"); ta.required = true; ta.maxLength = 1000; ta.placeholder = "내 마음을 적어 보세요"; ta.setAttribute("aria-label","나의 답");
+    const opts = el("div","opts");
+    const nick = el("input"); nick.type = "text"; nick.placeholder = "내 이름"; nick.maxLength = 20; nick.value = myName; nick.setAttribute("aria-label","내 이름");
+    const lab = el("label"), anon = el("input"); anon.type = "checkbox"; lab.append(anon, document.createTextNode("이름 없이"));
+    anon.onchange = () => nick.disabled = anon.checked;
+    const send = el("button","send","답 남기기"); send.type = "submit";
+    opts.append(nick, lab, send); f.append(ta, opts);
+    f.onsubmit = async e => {
+      e.preventDefault();
+      const body = ta.value.trim(); if (!body) return;
+      const author = anon.checked ? "" : nick.value.trim();
+      if (!anon.checked && author) { myName = author; store.set("advent-nick", author); renderMe(); }
+      send.disabled = true; send.textContent = "남기는 중…"; $("sStatus").hidden = true;
+      try {
+        const r = await api("POST", { action: "answer", day: d, body, author });
+        answers.push(r.item); mine.add(d); store.set("advent-mine", JSON.stringify([...mine]));
+        ta.value = ""; renderTree(); renderSheetAnswers(r.item.id);
+        toast("장식에 불이 켜졌어요");
+      } catch (err) {
+        const s = $("sStatus"); s.textContent = message(err, true); s.hidden = false;
+      } finally { send.disabled = false; send.textContent = "답 남기기"; }
+    };
+    wrap.append(f);
+  }
+  function renderSheetAnswers(fresh){
+    const d = sheetDay, ul = $("sAns"); ul.replaceChildren();
+    if (d > openDay) { $("sAnsH").textContent = ""; return; }
+    if (!loaded) { $("sAnsH").textContent = loadErr ? "친구들의 답을 불러오지 못했어요." : "친구들의 답을 불러오는 중…"; return; }
+    const list = answers.filter(a => a.day === d).sort((a,b) => a.ts - b.ts);
+    $("sAnsH").textContent = list.length ? "친구들의 답 " + list.length + "개" : "";
+    if (!list.length) {
+      const li = el("li","empty"); const im = el("img"); im.src = WREATH; im.alt = "";
+      li.append(im, document.createTextNode("아직 아무도 답하지 않았어요. 첫 번째로 마음을 나눠 주세요.")); ul.append(li); return;
+    }
+    for (const a of list) {
+      const li = el("li", a.id === fresh ? "new" : "");
+      li.append(el("p",null,a.body), el("div","who",((a.author || "").trim() || "이름 없이") + ", " + ago(a.ts)));
+      ul.append(li);
+    }
+  }
+
+  /* ---------- 시작 ---------- */
+  renderMe(); renderTree();
+  const m = location.hash.match(/^#d(\d{1,2})$/);
+  if (m && +m[1] >= 1 && +m[1] <= 31) openSheet(+m[1]);
+  load();
 })();
-
-/* 슬라이드 배너: 화살표, 점, 스와이프, 4초 자동 넘김 */
-document.querySelectorAll('.slider').forEach(function (slider) {
-  var track = slider.querySelector('.slider-track');
-  var slides = track.children, n = slides.length, i = 0, timer;
-  var dotsBox = slider.querySelector('.slider-dots');
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  for (var k = 0; k < n; k++) {
-    var d = document.createElement('button');
-    d.type = 'button'; d.setAttribute('aria-label', (k + 1) + '번째 사진');
-    d.addEventListener('click', (function (k) { return function () { go(k); restart(); }; })(k));
-    dotsBox.appendChild(d);
-  }
-  var dots = dotsBox.children;
-  function go(to) {
-    i = (to + n) % n;
-    track.style.transform = 'translateX(' + (-100 * i) + '%)';
-    for (var k = 0; k < n; k++) dots[k].setAttribute('aria-current', k === i ? 'true' : 'false');
-  }
-  function restart() { clearInterval(timer); if (!reduce) timer = setInterval(function () { go(i + 1); }, 4000); }
-  slider.querySelector('.prev').addEventListener('click', function () { go(i - 1); restart(); });
-  slider.querySelector('.next').addEventListener('click', function () { go(i + 1); restart(); });
-  var x0 = null;
-  slider.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
-  slider.addEventListener('touchend', function (e) {
-    if (x0 === null) return;
-    var dx = e.changedTouches[0].clientX - x0;
-    if (Math.abs(dx) > 40) { go(dx < 0 ? i + 1 : i - 1); restart(); }
-    x0 = null;
-  });
-  go(0); restart();
-});
 </script>
-
-<!-- 방문자 통계 (GoatCounter): https://yevop.goatcounter.com 에서 확인 -->
-<script data-goatcounter="https://yevop.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
