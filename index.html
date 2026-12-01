@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>12월의 은혜 · 2026 연말 회고 질문 31</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <!-- 홈 화면 아이콘 -->
 <link rel="icon" type="image/png" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -120,7 +120,7 @@ footer{color:var(--on-night); opacity:.6; text-align:center; font-size:15px; mar
 <main class="wrap">
   <header class="head">
     <h1>12월의 은혜</h1>
-    <p>하루에 하나씩 질문에 답할 때마다<br>트리 장식에 불이 켜져요</p>
+    <p>하루에 하나씩, 질문에 답할 때마다<br>트리 장식에 불이 켜져요</p>
   </header>
   <section class="card">
     <div class="me" id="me"></div>
@@ -130,7 +130,7 @@ footer{color:var(--on-night); opacity:.6; text-align:center; font-size:15px; mar
     <p class="note">장식을 누르면 질문이 열려요</p>
     <div class="status" id="status" role="status" hidden></div>
   </section>
-  <footer>질문 출처: lovegrowletter 크리스천 연말 회고 질문 31가지</footer>
+  <footer>질문 출처: 러브그로우레터 크리스천 연말 회고 질문 31가지</footer>
 </main>
 
 <div class="backdrop" id="backdrop">
@@ -395,7 +395,7 @@ const QUESTIONS = [
     $("sAnsH").textContent = list.length ? "친구들의 답 " + list.length + "개" : "";
     if (!list.length) {
       const li = el("li","empty"); const im = el("img"); im.src = WREATH; im.alt = "";
-      li.append(im, document.createTextNode("아직 아무도 답하지 않았어요. 첫 번째로 마음을 나눠 주세요.")); ul.append(li); return;
+      li.append(im, document.createTextNode("아직 아무도 답하지 않았어요. 첫 번째로 마음을 나눠 주세요")); ul.append(li); return;
     }
     for (const a of list) {
       const li = el("li", a.id === fresh ? "new" : "");
